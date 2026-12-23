@@ -53,7 +53,7 @@ conda activate pnd_rl_mjlab
 Clone the repository using Git:
 
 ```bash
-git clone https://github.com/pndbotics/pnd_rl_mjlab.git
+git clone https://github.com/XboticsTech/xbotics_rl_mjlab.git
 ```
 
 ### 2.2 Install Dependencies
@@ -78,7 +78,7 @@ All other dependencies are specified in the setup.py file.
 Navigate to the project root directory and install them with:
 
 ```bash
-cd pnd_rl_mjlab
+cd xbotics_rl_mjlab
 pip install -e .
 ```
 

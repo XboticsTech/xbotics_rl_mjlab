@@ -1,6 +1,6 @@
 # 真机部署（deploy_real）
 
-在 **PND Adam SP** 上通过 DDS 运行 **Beyond Mimic** ONNX 策略：订阅 `LowState`、发布 `LowCmd`，观测与 `deploy_mujoco` 中逻辑对齐（参考动作 + IMU + 关节误差等）。
+在 **Xbotics Adam SP** 上通过 DDS 运行 **Beyond Mimic** ONNX 策略：订阅 `LowState`、发布 `LowCmd`，观测与 `deploy_mujoco` 中逻辑对齐（参考动作 + IMU + 关节误差等）。
 
 当前主程序 **`deploy_real.py`** 与 **`config.py`** 仅支持 **`msg_type: "adam_sp"`**、**`imu_type: "pelvis"`**，**29 自由度** 部署。
 
@@ -9,7 +9,7 @@
 ## 依赖
 
 - `numpy`、`pyyaml`、`onnxruntime`
-- `pndbotics_sdk_py` 与 `cyclonedds`（见仓库根目录 [`install.sh`](../install.sh) 与 [pnd_sdk_python](https://github.com/pndbotics/pnd_sdk_python)）
+- `pndbotics_sdk_py` 与 `cyclonedds`（见仓库根目录 [`install.sh`](../install.sh) 与 [xbotics_sdk_python](https://github.com/XboticsTech/xbotics_sdk_python)）
 
 不再使用 `torch` / `legged_gym` 加载策略；策略文件为 **ONNX**。
 

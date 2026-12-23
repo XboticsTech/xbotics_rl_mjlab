@@ -1,10 +1,10 @@
-# PND RL Mjlab
+# Xbotics RL Mjlab
 
 
 ## ✳️ Overview
-PND RL Mjlab is a reinforcement learning project built upon the
+Xbotics RL Mjlab is a reinforcement learning project built upon the
 [mjlab](https://github.com/mujocolab/mjlab.git), using MuJoCo as its 
-physics simulation backend, currently supporting PND Adam SP.
+physics simulation backend, currently supporting Xbotics Adam SP.
 
 Mjlab combines [Isaac Lab](https://github.com/isaac-sim/IsaacLab)'s proven API
 with best-in-class [MuJoCo](https://github.com/google-deepmind/mujoco_warp)
@@ -132,7 +132,7 @@ For on-robot DDS deployment (including `--robot` selection) and MuJoCo sim deplo
 
 #### 4.1 Real robot (DDS)
 
-Requires [pnd_sdk_python](https://github.com/pndbotics/pnd_sdk_python), plus `numpy` / `pyyaml` / `onnxruntime`. Configs live under `deploy/deploy_real/configs/`.
+Requires [xbotics_sdk_python](https://github.com/XboticsTech/xbotics_sdk_python), plus `numpy` / `pyyaml` / `onnxruntime`. Configs live under `deploy/deploy_real/configs/`.
 
 ```bash
 cd deploy/deploy_real
